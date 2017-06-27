@@ -1,1 +1,1 @@
-- [Home](https://github.com/Seunghoon-Oh/test/wiki/How-it-Works)
+- [Home](https://github.com/Seunghoon-Oh/test/wiki/Home)
