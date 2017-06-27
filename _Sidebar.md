@@ -1,2 +1,1 @@
-- [sss](http://google.com)
-- Home
+- [Home](https://github.com/Seunghoon-Oh/test/wiki/How-it-Works)
