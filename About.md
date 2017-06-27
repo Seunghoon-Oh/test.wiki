@@ -1,6 +1,7 @@
 # ``<Chatting Application>``
 
-An AngularJS+Bootstrap Simple Chat Directive
+# Service overview
+A chat application that exchanges messages between A Client and B Client
 
 ![AngularJS Chat](https://raw.githubusercontent.com/irontec/angular-bootstrap-simple-chat/master/icon.png "AngularJS Chat")
 
