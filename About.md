@@ -1,4 +1,4 @@
-# ``<irontec-simple-chat>``
+# ``<Chatting Application>``
 
 An AngularJS+Bootstrap Simple Chat Directive
 
