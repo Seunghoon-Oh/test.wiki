@@ -10,7 +10,7 @@ A chat application that sends and receives messages between A Client and B Clien
 
 
 # Development scope
-* messages: array of messages to show.
+* A User and b user send and receive messages 1: 1.
 Message Format: {username: 'username', content: 'My message'}
 * username: username of the user using the app
 * input-placeholder-text: String, text in the input placeholder
