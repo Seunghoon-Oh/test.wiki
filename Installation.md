@@ -77,8 +77,9 @@ Download and unzip the source repository for this guide, or clone it using Git: 
 ```
 # Building & Deploying
 ```bash
-mvn clean install
+mvn clean package
 ```
+
 # Run
 ```bash
 java -jar chatting-kafka-0.1.0.jar
