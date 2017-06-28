@@ -1,5 +1,8 @@
 # Requirements
+* Java 1.8
+* Kafka 0.10.2
 
+# Dependencies
 ```json
 "dependencies": {
   "angularjs": "~1.3.8",
