@@ -3,7 +3,7 @@
 * Kafka 0.10.2
 
 # Download
-Download and unzip the source repository for this guide, or clone it using Git: git clone https://github.com/spring-guides/gs-messaging-stomp-websocket.git
+Download and unzip the source repository for this guide, or clone it using Git: git clone https://github.com/Seunghoon-Oh/chatting-kafka.git
 
 # Dependencies(pom.xml)
 ```xml
