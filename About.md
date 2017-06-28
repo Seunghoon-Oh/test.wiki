@@ -10,9 +10,6 @@ A chat application that sends and receives messages between A Client and B Clien
 
 
 # Development scope
-
-## Documentation
-### Params
 * messages: array of messages to show.
 Message Format: {username: 'username', content: 'My message'}
 * username: username of the user using the app
