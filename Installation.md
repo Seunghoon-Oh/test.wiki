@@ -76,9 +76,8 @@ Download and unzip the source repository for this guide, or clone it using Git: 
 
 ```
 # Building & Deploying
-### Install with Bower
 ```bash
-bower install --save angular-bootstrap-simple-chat
+mvn clean install
 ```
 ### Add the dependencies to your index.html
 ```html
