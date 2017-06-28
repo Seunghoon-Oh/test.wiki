@@ -1,7 +1,7 @@
 # ``<Chatting Application>``
 
 # Service overview
-A chat application that exchanges messages between A Client and B Client
+A chat application that sends and receives messages between A Client and B Client
 
 ![AngularJS Chat](https://raw.githubusercontent.com/irontec/angular-bootstrap-simple-chat/master/icon.png "AngularJS Chat")
 
