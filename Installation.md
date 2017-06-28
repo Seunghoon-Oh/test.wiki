@@ -2,7 +2,10 @@
 * Java 1.8
 * Kafka 0.10.2
 
-# Dependencies
+# Download
+Download and unzip the source repository for this guide, or clone it using Git: git clone https://github.com/spring-guides/gs-messaging-stomp-websocket.git
+
+# Dependencies(pom.xml)
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
