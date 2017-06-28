@@ -79,6 +79,11 @@ Download and unzip the source repository for this guide, or clone it using Git: 
 ```bash
 mvn clean install
 ```
+# Run
+```bash
+java -jar chatting-kafka-0.1.0.jar
+```
+
 ### Add the dependencies to your index.html
 ```html
 <!-- Dependencies -->
