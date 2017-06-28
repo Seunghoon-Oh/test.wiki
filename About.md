@@ -14,15 +14,3 @@ A chat application that sends and receives messages between A Client and B Clien
 * A user can send a single file to another user.
 * The client uses a web browser. It is a kind of web-based chatting program.
 * It has a message queue. A When a user sends a message, it pushes it to a message queue and then pulls this message and sends it to the another user.
-
-
-## Using themes
-* First, add the themes stylesheet to your index.html
-
-```html
-<link rel="stylesheet" href="bower_components/angular-bootstrap-simple-chat/src/css/themes.css">
-```
-* Define the theme you will use with the theme property
-* List of themes:
-  * irontec
-  * material
