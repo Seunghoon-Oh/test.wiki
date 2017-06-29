@@ -1,4 +1,5 @@
-# ``<irontec-simple-chat>``
+# Flow Char
+The following diagram shows what happens when you make a request to a service dependency
 
 An AngularJS+Bootstrap Simple Chat Directive
 
