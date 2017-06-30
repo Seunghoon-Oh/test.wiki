@@ -4,9 +4,10 @@
 * Spring-boot
 * kafka(Message Queue)
 
+
 # Architecture 
 * The following image shows what happens when you make a request to a service.
-* 
+
 
 ![Architecture ](http://postfiles2.naver.net/MjAxNzA2MzBfMjUx/MDAxNDk4ODAzNjQ3Nzky.wCsHuIqmNucj8HkFednyjYTXmvzQmFELjiNiocJywQcg.15ulcx8zNf_7HRXU9bYHAtOkqmj8mpUR8uBhq3YGs74g.PNG.jjiinn45/app2.PNG?type=w3 "Architecture ")
 
