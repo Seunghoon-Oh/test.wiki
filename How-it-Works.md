@@ -1,9 +1,7 @@
-# Flow Chart
+# Architecture 
 The following diagram shows what happens when you make a request to a service dependency
 
-An AngularJS+Bootstrap Simple Chat Directive
-
-![AngularJS Chat](https://raw.githubusercontent.com/irontec/angular-bootstrap-simple-chat/master/icon.png "AngularJS Chat")
+![Architecture ](http://postfiles2.naver.net/MjAxNzA2MzBfMjUx/MDAxNDk4ODAzNjQ3Nzky.wCsHuIqmNucj8HkFednyjYTXmvzQmFELjiNiocJywQcg.15ulcx8zNf_7HRXU9bYHAtOkqmj8mpUR8uBhq3YGs74g.PNG.jjiinn45/app2.PNG?type=w3 "Architecture ")
 
 # Usage
 ## Requirements
