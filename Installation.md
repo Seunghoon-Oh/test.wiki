@@ -1,5 +1,6 @@
 # Requirements
-* Java 1.8
+* Java 1.8 or later
+* Maven 3.0+
 * Kafka 0.10.2
 
 # Download
