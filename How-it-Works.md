@@ -3,6 +3,7 @@
 * Websocket(sockjs + stomp)
 * Spring-boot
 * kafka(Message Queue)
+* Zookeeper
 
 
 # Architecture 
