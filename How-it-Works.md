@@ -1,3 +1,9 @@
+# Used  technology
+* jquery
+* Websocket(sockjs + stomp)
+* Spring-boot
+* kafka(Message Queue)
+
 # Architecture 
 * The following image shows what happens when you make a request to a service.
 * 
