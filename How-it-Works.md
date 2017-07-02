@@ -15,10 +15,10 @@
 # work flow
 * The STOMP message is used between the web browser and the server in this application.
 * The server uses the kafka message queue.
-1. When a user inputs a message through a web browser and transmits it, it is transmitted as a STOMP message to the servo.
+1. When user A input a message through a web browser and transmits it as a STOMP message to the server.
 2. When the server receives the STOMP message, it puts it in the kafka broker topic via the kafka producer.
-3. kafka Consumer pulls a new message into the topic, and pulls it through websocket.
-4. User b checks messages coming in via websocket.
+3. kafka Consumer pulls a new message into the topic, and send it through websocket.
+4. User B receive messages coming via websocket.
 
 # Message(STOMP)
 * The service will accept messages containing a name in a STOMP message whose body is a JSON object. If the message given is "Hi~ Bread!!, How are u?", then the message might look something like this:
