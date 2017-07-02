@@ -21,13 +21,12 @@
 4. User b checks messages coming in via websocket.
 
 # Mmessage
-* 
+* The service will accept messages containing a name in a STOMP message whose body is a JSON object. If the message given is "Hi~ Bread!!, How are u?", then the message might look something like this:
 
 ```json
-"dependencies": {
-  "angularjs": "~1.3.8",
-  "bootstrap": "~3.3.1",
-  "angularjs-scroll-glue": "~0.0.1"
+{
+  "user": "Seunghoon-Oh",
+  "message": "Hi~ Bread!!, How are u?"
 }
 ```
 ## Installation
