@@ -85,3 +85,4 @@ mvn clean package
 ```bash
 java -jar chatting-kafka-0.1.0.jar
 ```
+* This will start the server on http://localhost:8080
