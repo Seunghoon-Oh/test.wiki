@@ -1,4 +1,3 @@
 - [About](https://github.com/Seunghoon-Oh/test/wiki/Home)
 - [Installation](https://github.com/Seunghoon-Oh/test/wiki/Installation)
 - [How It Works](https://github.com/Seunghoon-Oh/test/wiki/How-it-Works)
-- [How To Use](https://github.com/Seunghoon-Oh/test/wiki/How-To-Use)
