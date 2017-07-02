@@ -20,7 +20,7 @@
 3. kafka Consumer pulls a new message into the topic, and pulls it through websocket.
 4. User b checks messages coming in via websocket.
 
-# Mmessage
+# Message(STOMP)
 * The service will accept messages containing a name in a STOMP message whose body is a JSON object. If the message given is "Hi~ Bread!!, How are u?", then the message might look something like this:
 
 ```json
