@@ -2,7 +2,7 @@
 * jquery
 * Websocket(sockjs + stomp)
 * Spring-boot
-* kafka(Message Queue)
+* Apache Kafka(Message Queue)
 * Zookeeper
 
 
