@@ -31,6 +31,7 @@
 }
 ```
 # Source
+## Web
 ### index.html
 ```html
 <!DOCTYPE html>
@@ -167,10 +168,6 @@ function sub(){
     reader.loadend = function() {
     }
     reader.onload = function(e) {
-        console.log("e",e)
-        console.log("e.target",e.target)
-        console.log("e.target.result",e.target.result)
-        console.log("this.result",this.result)
         rawData = e.target.result;
         stompClient.send("/app/file", {},  JSON.stringify({'rawData': rawData, 'fileName': file.name, 'user': userInfo[0] }));
     }
@@ -249,7 +246,7 @@ function showMessage2(user, fileName, rawData) {
 }
 ```
 
-
+## Server
 ### ChattingController.java
 ```java
 package chatting;
