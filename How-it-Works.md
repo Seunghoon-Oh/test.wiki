@@ -26,8 +26,8 @@
 
 ```json
 {
-  "user": "Seunghoon-Oh",
-  "message": "Hi~ Bread!!, How are u?"
+    "user": "Seunghoon Oh",
+    "message": "Hi~ Bread!!, How are u?"
 }
 ```
 # 
