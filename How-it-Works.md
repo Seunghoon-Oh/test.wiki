@@ -73,6 +73,7 @@
 ```
 
 ### index.js
+- Create a web socket and send and receive messages.
 ```javascript
 var user;
 $(function(){
@@ -248,10 +249,10 @@ function showMessage2(user, fileName, rawData) {
 
 ## Server
 ### ChattingController.java
+- When a message is received, a controller that sends a message to the kafka broker via the kafka producer.
 ```java
 package chatting;
 
-import chatting.kafka.consumer.Receiver;
 import chatting.kafka.producer.Sender;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.messaging.handler.annotation.MessageMapping;
@@ -263,9 +264,6 @@ public class ChattingController {
 
     @Autowired
     private Sender sender;
-
-    @Autowired
-    private Receiver receiver;
     private static String BOOT_TOPIC = "chatting";
 
     @MessageMapping("/message")
