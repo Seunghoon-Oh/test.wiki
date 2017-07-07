@@ -31,7 +31,7 @@
 }
 ```
 # Source
-## index.html
+### index.html
 ```html
 <!DOCTYPE html>
 <html>
